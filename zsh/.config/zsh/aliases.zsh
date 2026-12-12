@@ -17,24 +17,8 @@ alias pull='git pull'
 alias checkout='git checkout'
 alias commit='git commit -m'
 alias branch='git branch'
-alias reset='git reset'
-alias diff='git diff'
-
-alias chd='checkout develop'
-
-# git flow
-# alias gfs='git flow feature start'
-# alias gfp='git flow feature publish'
-# alias gff='git flow feature finish'
-# alias finish='git flow feature finish'
-# alias ghs='git flow hotfix start'
-# alias ghp='git flow hotfix publish'
-# alias ghf='git flow hotfix finish'
 
 # unused — kept for reference
 # alias zsh='code ~/.zshrc'
 # alias ohmyzsh='code ~/.oh-my-zsh'
-# alias mongod="mongod --config /opt/homebrew/etc/mongod.conf --fork"
-# alias rnclean='$SCRIPTS_DIR/rnclean.sh'
-# alias zrnclean='z App && $SCRIPTS_DIR/rnclean.sh'
 # alias starwars='nc towel.blinkenlights.nl 23'

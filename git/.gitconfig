@@ -1,0 +1,22 @@
+# ~/.gitconfig — global git settings (tracked in dotfiles repo, stowed to ~)
+#
+# Change settings with `git config --global …` or edit this file directly;
+# both write here through the symlink.
+# Secrets or this-Mac-only settings (e.g. a different email, credential
+# helpers) → ~/.gitconfig.local, included at the bottom (not in git).
+
+[user]
+	# name is just a display label; GitHub links commits by email
+	name = andrewerrico
+	email = aserrico@gmail.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	# Global ignore patterns for every repo (see ~/.gitignore_global)
+	excludesfile = ~/.gitignore_global
+
+# Machine-specific overrides — keep last so it wins. Missing file is ignored.
+[include]
+	path = ~/.gitconfig.local

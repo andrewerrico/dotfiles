@@ -1,0 +1,6 @@
+# ~/.gitignore_global — ignored in every repo on this machine
+# (wired up by core.excludesfile in ~/.gitconfig). Editor/OS junk only;
+# project-specific ignores belong in that project's own .gitignore.
+
+*~
+.DS_Store

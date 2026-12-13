@@ -1,0 +1,21 @@
+printWidth: 80
+tabWidth: 2
+useTabs: false
+
+semi: false
+singleQuote: false
+quoteProps: "as-needed"
+trailingComma: "all"
+bracketSpacing: true
+objectWrap: "preserve"
+arrowParens: "always"
+
+bracketSameLine: false
+jsxSingleQuote: false
+singleAttributePerLine: false
+htmlWhitespaceSensitivity: "css"
+
+proseWrap: "preserve"
+
+endOfLine: "lf"
+embeddedLanguageFormatting: "auto"

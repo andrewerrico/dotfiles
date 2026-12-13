@@ -1,0 +1,31 @@
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+max_line_length = 80
+# spelling_language = en-US
+
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
+
+# Makefiles require real tabs.
+[Makefile]
+indent_style = tab
+
+[*.{py,java,kt,swift}]
+indent_size = 4
+
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+
+# Example: leave generated or vendored files alone.
+# [{package-lock.json,pnpm-lock.yaml,yarn.lock,**/vendor/**}]
+# indent_style = unset
+# indent_size = unset
+# trim_trailing_whitespace = unset
+# insert_final_newline = unset
